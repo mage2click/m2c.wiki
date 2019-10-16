@@ -22,12 +22,12 @@ Select **PHP language level** to match PHP version used in your Magento project.
 
 For **CLI Interpreter**, click on three dots to add new one. A new **CLI Interpreters** dialog box will appear, press on plus (+) sign and choose `From Docker, Vagrant, VM, Remote...`
 [[images/debugging-with-xdebug/m2c-xdebug-configuration-cli-interpreters.png]]
-In the appeared dialog box, select `Docker` and for **Image name** choose mage2click xdebug Docker image with corresponding PHP version to your Magento project, for example `mage2click/m2c:php-fpm-7.2-xdebug-alpine`. Press Ok.
+In the appeared dialog box, select `Docker` and for **Image name** choose mage2click xdebug Docker image with corresponding PHP version to your Magento project, for example `mage2click/m2c:php-fpm-7.2-xdebug-alpine`. Press `OK`.
 [[images/debugging-with-xdebug/m2c-xdebug-configuration-remote-php-interpreter.png]]
-Also, press OK on **CLI Interpreters** dialogue box.
+Also, press `OK` on **CLI Interpreters** dialogue box.
 [[images/debugging-with-xdebug/m2c-xdebug-configuration-cli-interpreters-ok.png]]
-Make sure that newly created **CLI Interpreter** is selected and press OK on **PHP** preferences section.
-[[images/debugging-with-xdebug/m2c-xdebug-configuration-cli-interpreters.png]]
+Make sure that newly created **CLI Interpreter** is selected and press `OK` on **PHP** preferences section.
+[[images/debugging-with-xdebug/m2c-xdebug-configuration-php-preferences.png]]
 ## Usage
 To start/stop debugging, press `Start/Stop Listening for PHP Debug Connections` button.
 [[images/debugging-with-xdebug/m2c-xdebug-configuration-start-stop-debugging.png]]

@@ -20,7 +20,7 @@ Preferences | Languages & Frameworks | PHP
 
 Select **PHP language level** to match PHP version used in your Magento project.
 
-For **CLI Interpreter**, click on three dots to add new one. A new **CLI Interpreters** dialog box will appear, press on plus (+) sign and choose `From Docker, Vagrant, VM, Remote...`
+For **CLI Interpreter**, click on three dots to add a new one. A new **CLI Interpreters** dialog box will appear, press on plus (+) sign and choose `From Docker, Vagrant, VM, Remote...`
 [[images/debugging-with-xdebug/m2c-xdebug-configuration-cli-interpreters.png]]
 In the appeared dialog box, select `Docker` and for **Image name** choose mage2click xdebug Docker image with corresponding PHP version to your Magento project, for example `mage2click/m2c:php-fpm-7.2-xdebug-alpine`. Press `OK`.
 [[images/debugging-with-xdebug/m2c-xdebug-configuration-remote-php-interpreter.png]]
@@ -31,5 +31,6 @@ Make sure that newly created **CLI Interpreter** is selected and press `OK` on *
 ## Usage
 To start/stop debugging, press `Start/Stop Listening for PHP Debug Connections` button.
 [[images/debugging-with-xdebug/m2c-xdebug-configuration-start-stop-debugging.png]]
-On the browser side, you will need to set `XDEBUG_SESSION` cookie to activate Xdebug or simply use **Xdebug Helper** browser extension for that.
+On the browser side, you will need to set `XDEBUG_SESSION` cookie to activate Xdebug or simply use **Xdebug Helper** browser extension for that.  
+**IMPORTANT!** Be aware that when you have activated debugging in the browser or have set XDEBUG_SESSION cookie value, Xdebug remains active even if you are not activating debugging at IDE side! For best performance, deactivate debugging in the browser or unset XDEBUG_SESSION cookie value when you are not debugging.
 [[images/debugging-with-xdebug/m2c-xdebug-configuration-browser.png]]

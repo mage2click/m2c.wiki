@@ -32,5 +32,6 @@ Make sure that newly created **CLI Interpreter** is selected and press `OK` on *
 To start/stop debugging, press `Start/Stop Listening for PHP Debug Connections` button.
 [[images/debugging-with-xdebug/m2c-xdebug-configuration-start-stop-debugging.png]]
 On the browser side, you will need to set `XDEBUG_SESSION` cookie to activate Xdebug or simply use **Xdebug Helper** browser extension for that.  
+
 **IMPORTANT!** Be aware that when you have activated debugging in the browser or have set XDEBUG_SESSION cookie value, Xdebug remains active even if you are not activating debugging at IDE side! For best performance, deactivate debugging in the browser or unset XDEBUG_SESSION cookie value when you are not debugging.
 [[images/debugging-with-xdebug/m2c-xdebug-configuration-browser.png]]

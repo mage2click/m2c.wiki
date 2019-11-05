@@ -1,0 +1,1 @@
+Copyright © 2019 Mage2click, Dmitry Shkoliar. All Rights Reserved

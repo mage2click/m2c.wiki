@@ -1,1 +1,1 @@
-Copyright © 2019 Mage2click, Dmitry Shkoliar. All Rights Reserved
+Copyright © 2019 [Mage2click](https://github.com/mage2click), [Dmitry Shkoliar](https://github.com/shkoliar). All Rights Reserved
